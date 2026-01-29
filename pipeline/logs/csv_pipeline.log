@@ -1,0 +1,1853 @@
+2026-01-29 17:13:24,249 - INFO - Configuration loaded successfully
+2026-01-29 17:13:24,250 - INFO - Starting CSV pipeline run
+2026-01-29 17:13:24,257 - ERROR - Failed to connect to database: connection to server at "postgres" (172.19.0.2), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+2026-01-29 17:13:24,259 - INFO - CSV pipeline scheduled to run every 30 seconds
+2026-01-29 17:13:54,270 - INFO - Starting CSV pipeline run
+2026-01-29 17:13:54,335 - INFO - Connected to database successfully
+2026-01-29 17:13:54,337 - INFO - Processing CSV source: sample_users
+2026-01-29 17:13:54,337 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:13:54,338 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:13:54,342 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:13:54,342 - INFO - Processing CSV source: sample_products
+2026-01-29 17:13:54,343 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:13:54,344 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:13:54,348 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:13:54,348 - INFO - CSV pipeline run completed
+2026-01-29 17:14:24,404 - INFO - Starting CSV pipeline run
+2026-01-29 17:14:24,430 - INFO - Connected to database successfully
+2026-01-29 17:14:24,431 - INFO - Processing CSV source: sample_users
+2026-01-29 17:14:24,431 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:14:24,432 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:14:24,434 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:14:24,435 - INFO - Processing CSV source: sample_products
+2026-01-29 17:14:24,435 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:14:24,436 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:14:24,437 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:14:24,438 - INFO - CSV pipeline run completed
+2026-01-29 17:14:54,452 - INFO - Starting CSV pipeline run
+2026-01-29 17:14:54,643 - INFO - Connected to database successfully
+2026-01-29 17:14:54,648 - INFO - Processing CSV source: sample_users
+2026-01-29 17:14:54,651 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:14:54,656 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:14:54,668 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:14:54,672 - INFO - Processing CSV source: sample_products
+2026-01-29 17:14:54,674 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:14:54,680 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:14:54,688 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:14:54,692 - INFO - CSV pipeline run completed
+2026-01-29 17:15:24,705 - INFO - Starting CSV pipeline run
+2026-01-29 17:15:24,733 - INFO - Connected to database successfully
+2026-01-29 17:15:24,734 - INFO - Processing CSV source: sample_users
+2026-01-29 17:15:24,734 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:15:24,735 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:15:24,739 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:15:24,740 - INFO - Processing CSV source: sample_products
+2026-01-29 17:15:24,741 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:15:24,742 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:15:24,745 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:15:24,746 - INFO - CSV pipeline run completed
+2026-01-29 17:15:54,756 - INFO - Starting CSV pipeline run
+2026-01-29 17:15:54,781 - INFO - Connected to database successfully
+2026-01-29 17:15:54,783 - INFO - Processing CSV source: sample_users
+2026-01-29 17:15:54,783 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:15:54,785 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:15:54,790 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:15:54,790 - INFO - Processing CSV source: sample_products
+2026-01-29 17:15:54,790 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:15:54,791 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:15:54,792 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:15:54,792 - INFO - CSV pipeline run completed
+2026-01-29 17:16:24,800 - INFO - Starting CSV pipeline run
+2026-01-29 17:16:24,832 - INFO - Connected to database successfully
+2026-01-29 17:16:24,833 - INFO - Processing CSV source: sample_users
+2026-01-29 17:16:24,835 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:16:24,835 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:16:24,838 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:16:24,839 - INFO - Processing CSV source: sample_products
+2026-01-29 17:16:24,840 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:16:24,841 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:16:24,843 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:16:24,844 - INFO - CSV pipeline run completed
+2026-01-29 17:16:54,871 - INFO - Starting CSV pipeline run
+2026-01-29 17:16:54,900 - INFO - Connected to database successfully
+2026-01-29 17:16:54,901 - INFO - Processing CSV source: sample_users
+2026-01-29 17:16:54,902 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:16:54,902 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:16:54,904 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:16:54,905 - INFO - Processing CSV source: sample_products
+2026-01-29 17:16:54,905 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:16:54,906 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:16:54,907 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:16:54,907 - INFO - CSV pipeline run completed
+2026-01-29 17:17:24,917 - INFO - Starting CSV pipeline run
+2026-01-29 17:17:24,940 - INFO - Connected to database successfully
+2026-01-29 17:17:24,941 - INFO - Processing CSV source: sample_users
+2026-01-29 17:17:24,942 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:17:24,942 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:17:24,945 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:17:24,946 - INFO - Processing CSV source: sample_products
+2026-01-29 17:17:24,948 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:17:24,949 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:17:24,951 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:17:24,951 - INFO - CSV pipeline run completed
+2026-01-29 17:17:54,961 - INFO - Starting CSV pipeline run
+2026-01-29 17:17:54,986 - INFO - Connected to database successfully
+2026-01-29 17:17:54,988 - INFO - Processing CSV source: sample_users
+2026-01-29 17:17:54,989 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:17:54,990 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:17:54,994 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:17:54,994 - INFO - Processing CSV source: sample_products
+2026-01-29 17:17:54,994 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:17:54,995 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:17:55,002 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:17:55,002 - INFO - CSV pipeline run completed
+2026-01-29 17:18:25,017 - INFO - Starting CSV pipeline run
+2026-01-29 17:18:25,147 - INFO - Connected to database successfully
+2026-01-29 17:18:25,149 - INFO - Processing CSV source: sample_users
+2026-01-29 17:18:25,150 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:18:25,150 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:18:25,155 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:18:25,155 - INFO - Processing CSV source: sample_products
+2026-01-29 17:18:25,156 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:18:25,157 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:18:25,160 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:18:25,161 - INFO - CSV pipeline run completed
+2026-01-29 17:18:55,179 - INFO - Starting CSV pipeline run
+2026-01-29 17:18:55,510 - INFO - Connected to database successfully
+2026-01-29 17:18:55,514 - INFO - Processing CSV source: sample_users
+2026-01-29 17:18:55,516 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:18:55,520 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:18:55,538 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:18:55,541 - INFO - Processing CSV source: sample_products
+2026-01-29 17:18:55,543 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:18:55,546 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:18:55,552 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:18:55,553 - INFO - CSV pipeline run completed
+2026-01-29 17:19:25,613 - INFO - Starting CSV pipeline run
+2026-01-29 17:19:25,666 - INFO - Connected to database successfully
+2026-01-29 17:19:25,667 - INFO - Processing CSV source: sample_users
+2026-01-29 17:19:25,668 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:19:25,669 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:19:25,673 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:19:25,674 - INFO - Processing CSV source: sample_products
+2026-01-29 17:19:25,675 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:19:25,676 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:19:25,678 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:19:25,679 - INFO - CSV pipeline run completed
+2026-01-29 17:19:55,696 - INFO - Starting CSV pipeline run
+2026-01-29 17:19:55,734 - INFO - Connected to database successfully
+2026-01-29 17:19:55,735 - INFO - Processing CSV source: sample_users
+2026-01-29 17:19:55,736 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:19:55,737 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:19:55,743 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:19:55,744 - INFO - Processing CSV source: sample_products
+2026-01-29 17:19:55,746 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:19:55,747 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:19:55,749 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:19:55,750 - INFO - CSV pipeline run completed
+2026-01-29 17:20:25,759 - INFO - Starting CSV pipeline run
+2026-01-29 17:20:25,779 - INFO - Connected to database successfully
+2026-01-29 17:20:25,779 - INFO - Processing CSV source: sample_users
+2026-01-29 17:20:25,780 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:20:25,780 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:20:25,783 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:20:25,783 - INFO - Processing CSV source: sample_products
+2026-01-29 17:20:25,784 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:20:25,784 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:20:25,786 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:20:25,787 - INFO - CSV pipeline run completed
+2026-01-29 17:20:55,796 - INFO - Starting CSV pipeline run
+2026-01-29 17:20:55,818 - INFO - Connected to database successfully
+2026-01-29 17:20:55,818 - INFO - Processing CSV source: sample_users
+2026-01-29 17:20:55,819 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:20:55,822 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:20:55,827 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:20:55,830 - INFO - Processing CSV source: sample_products
+2026-01-29 17:20:55,830 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:20:55,831 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:20:55,833 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:20:55,835 - INFO - CSV pipeline run completed
+2026-01-29 17:21:25,843 - INFO - Starting CSV pipeline run
+2026-01-29 17:21:25,864 - INFO - Connected to database successfully
+2026-01-29 17:21:25,865 - INFO - Processing CSV source: sample_users
+2026-01-29 17:21:25,866 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:21:25,867 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:21:25,870 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:21:25,871 - INFO - Processing CSV source: sample_products
+2026-01-29 17:21:25,871 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:21:25,872 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:21:25,873 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:21:25,873 - INFO - CSV pipeline run completed
+2026-01-29 17:21:55,881 - INFO - Starting CSV pipeline run
+2026-01-29 17:21:55,901 - INFO - Connected to database successfully
+2026-01-29 17:21:55,901 - INFO - Processing CSV source: sample_users
+2026-01-29 17:21:55,902 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:21:55,904 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:21:55,906 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:21:55,907 - INFO - Processing CSV source: sample_products
+2026-01-29 17:21:55,907 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:21:55,908 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:21:55,909 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:21:55,909 - INFO - CSV pipeline run completed
+2026-01-29 17:22:25,915 - INFO - Starting CSV pipeline run
+2026-01-29 17:22:25,937 - INFO - Connected to database successfully
+2026-01-29 17:22:25,938 - INFO - Processing CSV source: sample_users
+2026-01-29 17:22:25,939 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:22:25,939 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:22:25,941 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:22:25,942 - INFO - Processing CSV source: sample_products
+2026-01-29 17:22:25,942 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:22:25,943 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:22:25,944 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:22:25,944 - INFO - CSV pipeline run completed
+2026-01-29 17:22:55,952 - INFO - Starting CSV pipeline run
+2026-01-29 17:22:55,987 - INFO - Connected to database successfully
+2026-01-29 17:22:55,988 - INFO - Processing CSV source: sample_users
+2026-01-29 17:22:55,988 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:22:55,988 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:22:55,993 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:22:55,994 - INFO - Processing CSV source: sample_products
+2026-01-29 17:22:55,995 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:22:55,995 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:22:55,997 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:22:55,998 - INFO - CSV pipeline run completed
+2026-01-29 17:23:26,005 - INFO - Starting CSV pipeline run
+2026-01-29 17:23:26,025 - INFO - Connected to database successfully
+2026-01-29 17:23:26,025 - INFO - Processing CSV source: sample_users
+2026-01-29 17:23:26,025 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:23:26,026 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:23:26,028 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:23:26,029 - INFO - Processing CSV source: sample_products
+2026-01-29 17:23:26,029 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:23:26,030 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:23:26,031 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:23:26,032 - INFO - CSV pipeline run completed
+2026-01-29 17:23:56,077 - INFO - Starting CSV pipeline run
+2026-01-29 17:23:56,098 - INFO - Connected to database successfully
+2026-01-29 17:23:56,099 - INFO - Processing CSV source: sample_users
+2026-01-29 17:23:56,099 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:23:56,100 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:23:56,102 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:23:56,103 - INFO - Processing CSV source: sample_products
+2026-01-29 17:23:56,103 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:23:56,104 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:23:56,105 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:23:56,105 - INFO - CSV pipeline run completed
+2026-01-29 17:24:26,112 - INFO - Starting CSV pipeline run
+2026-01-29 17:24:26,131 - INFO - Connected to database successfully
+2026-01-29 17:24:26,131 - INFO - Processing CSV source: sample_users
+2026-01-29 17:24:26,132 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:24:26,132 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:24:26,134 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:24:26,135 - INFO - Processing CSV source: sample_products
+2026-01-29 17:24:26,135 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:24:26,136 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:24:26,137 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:24:26,137 - INFO - CSV pipeline run completed
+2026-01-29 17:24:56,146 - INFO - Starting CSV pipeline run
+2026-01-29 17:24:56,166 - INFO - Connected to database successfully
+2026-01-29 17:24:56,166 - INFO - Processing CSV source: sample_users
+2026-01-29 17:24:56,167 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:24:56,167 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:24:56,169 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:24:56,169 - INFO - Processing CSV source: sample_products
+2026-01-29 17:24:56,170 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:24:56,170 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:24:56,171 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:24:56,172 - INFO - CSV pipeline run completed
+2026-01-29 17:25:26,179 - INFO - Starting CSV pipeline run
+2026-01-29 17:25:26,202 - INFO - Connected to database successfully
+2026-01-29 17:25:26,203 - INFO - Processing CSV source: sample_users
+2026-01-29 17:25:26,203 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:25:26,203 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:25:26,210 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:25:26,210 - INFO - Processing CSV source: sample_products
+2026-01-29 17:25:26,210 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:25:26,211 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:25:26,213 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:25:26,214 - INFO - CSV pipeline run completed
+2026-01-29 17:25:56,220 - INFO - Starting CSV pipeline run
+2026-01-29 17:25:56,239 - INFO - Connected to database successfully
+2026-01-29 17:25:56,239 - INFO - Processing CSV source: sample_users
+2026-01-29 17:25:56,240 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:25:56,241 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:25:56,243 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:25:56,244 - INFO - Processing CSV source: sample_products
+2026-01-29 17:25:56,244 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:25:56,245 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:25:56,246 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:25:56,247 - INFO - CSV pipeline run completed
+2026-01-29 17:26:26,253 - INFO - Starting CSV pipeline run
+2026-01-29 17:26:26,278 - INFO - Connected to database successfully
+2026-01-29 17:26:26,278 - INFO - Processing CSV source: sample_users
+2026-01-29 17:26:26,279 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:26:26,279 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:26:26,283 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:26:26,284 - INFO - Processing CSV source: sample_products
+2026-01-29 17:26:26,284 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:26:26,285 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:26:26,286 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:26:26,287 - INFO - CSV pipeline run completed
+2026-01-29 17:26:56,294 - INFO - Starting CSV pipeline run
+2026-01-29 17:26:56,319 - INFO - Connected to database successfully
+2026-01-29 17:26:56,321 - INFO - Processing CSV source: sample_users
+2026-01-29 17:26:56,322 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:26:56,323 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:26:56,326 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:26:56,326 - INFO - Processing CSV source: sample_products
+2026-01-29 17:26:56,327 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:26:56,327 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:26:56,329 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:26:56,329 - INFO - CSV pipeline run completed
+2026-01-29 17:27:26,335 - INFO - Starting CSV pipeline run
+2026-01-29 17:27:26,358 - INFO - Connected to database successfully
+2026-01-29 17:27:26,358 - INFO - Processing CSV source: sample_users
+2026-01-29 17:27:26,359 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:27:26,359 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:27:26,362 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:27:26,363 - INFO - Processing CSV source: sample_products
+2026-01-29 17:27:26,363 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:27:26,364 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:27:26,365 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:27:26,365 - INFO - CSV pipeline run completed
+2026-01-29 17:27:56,371 - INFO - Starting CSV pipeline run
+2026-01-29 17:27:56,395 - INFO - Connected to database successfully
+2026-01-29 17:27:56,395 - INFO - Processing CSV source: sample_users
+2026-01-29 17:27:56,396 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:27:56,397 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:27:56,400 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:27:56,401 - INFO - Processing CSV source: sample_products
+2026-01-29 17:27:56,401 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:27:56,402 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:27:56,403 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:27:56,404 - INFO - CSV pipeline run completed
+2026-01-29 17:28:26,411 - INFO - Starting CSV pipeline run
+2026-01-29 17:28:26,430 - INFO - Connected to database successfully
+2026-01-29 17:28:26,430 - INFO - Processing CSV source: sample_users
+2026-01-29 17:28:26,431 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:28:26,431 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:28:26,434 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:28:26,434 - INFO - Processing CSV source: sample_products
+2026-01-29 17:28:26,435 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:28:26,435 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:28:26,436 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:28:26,437 - INFO - CSV pipeline run completed
+2026-01-29 17:28:56,445 - INFO - Starting CSV pipeline run
+2026-01-29 17:28:56,465 - INFO - Connected to database successfully
+2026-01-29 17:28:56,466 - INFO - Processing CSV source: sample_users
+2026-01-29 17:28:56,466 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:28:56,467 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:28:56,470 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:28:56,471 - INFO - Processing CSV source: sample_products
+2026-01-29 17:28:56,471 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:28:56,472 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:28:56,473 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:28:56,473 - INFO - CSV pipeline run completed
+2026-01-29 17:29:26,480 - INFO - Starting CSV pipeline run
+2026-01-29 17:29:26,500 - INFO - Connected to database successfully
+2026-01-29 17:29:26,500 - INFO - Processing CSV source: sample_users
+2026-01-29 17:29:26,501 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:29:26,501 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:29:26,503 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:29:26,504 - INFO - Processing CSV source: sample_products
+2026-01-29 17:29:26,504 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:29:26,505 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:29:26,506 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:29:26,506 - INFO - CSV pipeline run completed
+2026-01-29 17:29:56,512 - INFO - Starting CSV pipeline run
+2026-01-29 17:29:56,532 - INFO - Connected to database successfully
+2026-01-29 17:29:56,532 - INFO - Processing CSV source: sample_users
+2026-01-29 17:29:56,533 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:29:56,533 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:29:56,536 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:29:56,536 - INFO - Processing CSV source: sample_products
+2026-01-29 17:29:56,537 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:29:56,537 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:29:56,539 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:29:56,539 - INFO - CSV pipeline run completed
+2026-01-29 17:30:26,546 - INFO - Starting CSV pipeline run
+2026-01-29 17:30:26,576 - INFO - Connected to database successfully
+2026-01-29 17:30:26,576 - INFO - Processing CSV source: sample_users
+2026-01-29 17:30:26,576 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:30:26,579 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:30:26,581 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:30:26,584 - INFO - Processing CSV source: sample_products
+2026-01-29 17:30:26,585 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:30:26,586 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:30:26,588 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:30:26,589 - INFO - CSV pipeline run completed
+2026-01-29 17:30:56,595 - INFO - Starting CSV pipeline run
+2026-01-29 17:30:56,623 - INFO - Connected to database successfully
+2026-01-29 17:30:56,624 - INFO - Processing CSV source: sample_users
+2026-01-29 17:30:56,624 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:30:56,626 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:30:56,630 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:30:56,632 - INFO - Processing CSV source: sample_products
+2026-01-29 17:30:56,632 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:30:56,633 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:30:56,637 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:30:56,638 - INFO - CSV pipeline run completed
+2026-01-29 17:31:26,648 - INFO - Starting CSV pipeline run
+2026-01-29 17:31:26,674 - INFO - Connected to database successfully
+2026-01-29 17:31:26,675 - INFO - Processing CSV source: sample_users
+2026-01-29 17:31:26,676 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:31:26,677 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:31:26,681 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:31:26,681 - INFO - Processing CSV source: sample_products
+2026-01-29 17:31:26,682 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:31:26,682 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:31:26,684 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:31:26,685 - INFO - CSV pipeline run completed
+2026-01-29 17:31:56,691 - INFO - Starting CSV pipeline run
+2026-01-29 17:31:56,719 - INFO - Connected to database successfully
+2026-01-29 17:31:56,720 - INFO - Processing CSV source: sample_users
+2026-01-29 17:31:56,720 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:31:56,720 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:31:56,723 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:31:56,724 - INFO - Processing CSV source: sample_products
+2026-01-29 17:31:56,724 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:31:56,724 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:31:56,726 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:31:56,726 - INFO - CSV pipeline run completed
+2026-01-29 17:32:26,736 - INFO - Starting CSV pipeline run
+2026-01-29 17:32:26,805 - INFO - Connected to database successfully
+2026-01-29 17:32:26,807 - INFO - Processing CSV source: sample_users
+2026-01-29 17:32:26,810 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:32:26,811 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:32:26,818 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:32:26,820 - INFO - Processing CSV source: sample_products
+2026-01-29 17:32:26,821 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:32:26,822 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:32:26,826 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:32:26,827 - INFO - CSV pipeline run completed
+2026-01-29 17:32:56,842 - INFO - Starting CSV pipeline run
+2026-01-29 17:32:56,883 - INFO - Connected to database successfully
+2026-01-29 17:32:56,884 - INFO - Processing CSV source: sample_users
+2026-01-29 17:32:56,885 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:32:56,886 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:32:56,889 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:32:56,890 - INFO - Processing CSV source: sample_products
+2026-01-29 17:32:56,891 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:32:56,892 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:32:56,895 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:32:56,895 - INFO - CSV pipeline run completed
+2026-01-29 17:33:26,904 - INFO - Starting CSV pipeline run
+2026-01-29 17:33:26,928 - INFO - Connected to database successfully
+2026-01-29 17:33:26,929 - INFO - Processing CSV source: sample_users
+2026-01-29 17:33:26,929 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:33:26,930 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:33:26,933 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:33:26,934 - INFO - Processing CSV source: sample_products
+2026-01-29 17:33:26,934 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:33:26,935 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:33:26,937 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:33:26,937 - INFO - CSV pipeline run completed
+2026-01-29 17:33:56,944 - INFO - Starting CSV pipeline run
+2026-01-29 17:33:56,963 - INFO - Connected to database successfully
+2026-01-29 17:33:56,964 - INFO - Processing CSV source: sample_users
+2026-01-29 17:33:56,964 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:33:56,964 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:33:56,967 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:33:56,968 - INFO - Processing CSV source: sample_products
+2026-01-29 17:33:56,968 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:33:56,969 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:33:56,970 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:33:56,970 - INFO - CSV pipeline run completed
+2026-01-29 17:34:26,977 - INFO - Starting CSV pipeline run
+2026-01-29 17:34:26,997 - INFO - Connected to database successfully
+2026-01-29 17:34:26,998 - INFO - Processing CSV source: sample_users
+2026-01-29 17:34:26,998 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:34:26,998 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:34:27,001 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:34:27,002 - INFO - Processing CSV source: sample_products
+2026-01-29 17:34:27,002 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:34:27,003 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:34:27,004 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:34:27,005 - INFO - CSV pipeline run completed
+2026-01-29 17:34:57,011 - INFO - Starting CSV pipeline run
+2026-01-29 17:34:57,031 - INFO - Connected to database successfully
+2026-01-29 17:34:57,031 - INFO - Processing CSV source: sample_users
+2026-01-29 17:34:57,031 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:34:57,032 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:34:57,034 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:34:57,035 - INFO - Processing CSV source: sample_products
+2026-01-29 17:34:57,035 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:34:57,036 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:34:57,037 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:34:57,037 - INFO - CSV pipeline run completed
+2026-01-29 17:35:27,043 - INFO - Starting CSV pipeline run
+2026-01-29 17:35:27,063 - INFO - Connected to database successfully
+2026-01-29 17:35:27,063 - INFO - Processing CSV source: sample_users
+2026-01-29 17:35:27,064 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:35:27,064 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:35:27,067 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:35:27,067 - INFO - Processing CSV source: sample_products
+2026-01-29 17:35:27,068 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:35:27,068 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:35:27,070 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:35:27,070 - INFO - CSV pipeline run completed
+2026-01-29 17:35:57,076 - INFO - Starting CSV pipeline run
+2026-01-29 17:35:57,095 - INFO - Connected to database successfully
+2026-01-29 17:35:57,096 - INFO - Processing CSV source: sample_users
+2026-01-29 17:35:57,096 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:35:57,096 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:35:57,099 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:35:57,099 - INFO - Processing CSV source: sample_products
+2026-01-29 17:35:57,099 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:35:57,100 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:35:57,101 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:35:57,102 - INFO - CSV pipeline run completed
+2026-01-29 17:36:27,108 - INFO - Starting CSV pipeline run
+2026-01-29 17:36:27,131 - INFO - Connected to database successfully
+2026-01-29 17:36:27,132 - INFO - Processing CSV source: sample_users
+2026-01-29 17:36:27,132 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:36:27,132 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:36:27,135 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:36:27,135 - INFO - Processing CSV source: sample_products
+2026-01-29 17:36:27,135 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:36:27,136 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:36:27,137 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:36:27,138 - INFO - CSV pipeline run completed
+2026-01-29 17:36:57,146 - INFO - Starting CSV pipeline run
+2026-01-29 17:36:57,168 - INFO - Connected to database successfully
+2026-01-29 17:36:57,169 - INFO - Processing CSV source: sample_users
+2026-01-29 17:36:57,169 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:36:57,170 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:36:57,173 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:36:57,173 - INFO - Processing CSV source: sample_products
+2026-01-29 17:36:57,174 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:36:57,175 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:36:57,176 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:36:57,177 - INFO - CSV pipeline run completed
+2026-01-29 17:37:27,187 - INFO - Starting CSV pipeline run
+2026-01-29 17:37:27,207 - INFO - Connected to database successfully
+2026-01-29 17:37:27,208 - INFO - Processing CSV source: sample_users
+2026-01-29 17:37:27,208 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:37:27,209 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:37:27,211 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:37:27,212 - INFO - Processing CSV source: sample_products
+2026-01-29 17:37:27,213 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:37:27,213 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:37:27,215 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:37:27,215 - INFO - CSV pipeline run completed
+2026-01-29 17:37:57,221 - INFO - Starting CSV pipeline run
+2026-01-29 17:37:57,243 - INFO - Connected to database successfully
+2026-01-29 17:37:57,243 - INFO - Processing CSV source: sample_users
+2026-01-29 17:37:57,243 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:37:57,244 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:37:57,247 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:37:57,247 - INFO - Processing CSV source: sample_products
+2026-01-29 17:37:57,247 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:37:57,248 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:37:57,249 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:37:57,249 - INFO - CSV pipeline run completed
+2026-01-29 17:38:27,255 - INFO - Starting CSV pipeline run
+2026-01-29 17:38:27,278 - INFO - Connected to database successfully
+2026-01-29 17:38:27,278 - INFO - Processing CSV source: sample_users
+2026-01-29 17:38:27,279 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:38:27,279 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:38:27,282 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:38:27,282 - INFO - Processing CSV source: sample_products
+2026-01-29 17:38:27,282 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:38:27,283 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:38:27,285 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:38:27,285 - INFO - CSV pipeline run completed
+2026-01-29 17:38:57,291 - INFO - Starting CSV pipeline run
+2026-01-29 17:38:57,313 - INFO - Connected to database successfully
+2026-01-29 17:38:57,313 - INFO - Processing CSV source: sample_users
+2026-01-29 17:38:57,314 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:38:57,314 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:38:57,316 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:38:57,317 - INFO - Processing CSV source: sample_products
+2026-01-29 17:38:57,318 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:38:57,318 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:38:57,319 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:38:57,320 - INFO - CSV pipeline run completed
+2026-01-29 17:39:27,326 - INFO - Starting CSV pipeline run
+2026-01-29 17:39:27,345 - INFO - Connected to database successfully
+2026-01-29 17:39:27,345 - INFO - Processing CSV source: sample_users
+2026-01-29 17:39:27,346 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:39:27,346 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:39:27,349 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:39:27,350 - INFO - Processing CSV source: sample_products
+2026-01-29 17:39:27,350 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:39:27,351 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:39:27,352 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:39:27,352 - INFO - CSV pipeline run completed
+2026-01-29 17:39:57,359 - INFO - Starting CSV pipeline run
+2026-01-29 17:39:57,380 - INFO - Connected to database successfully
+2026-01-29 17:39:57,380 - INFO - Processing CSV source: sample_users
+2026-01-29 17:39:57,380 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:39:57,381 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:39:57,383 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:39:57,384 - INFO - Processing CSV source: sample_products
+2026-01-29 17:39:57,384 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:39:57,385 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:39:57,386 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:39:57,386 - INFO - CSV pipeline run completed
+2026-01-29 17:40:27,393 - INFO - Starting CSV pipeline run
+2026-01-29 17:40:27,412 - INFO - Connected to database successfully
+2026-01-29 17:40:27,412 - INFO - Processing CSV source: sample_users
+2026-01-29 17:40:27,412 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:40:27,413 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:40:27,415 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:40:27,415 - INFO - Processing CSV source: sample_products
+2026-01-29 17:40:27,416 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:40:27,416 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:40:27,417 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:40:27,418 - INFO - CSV pipeline run completed
+2026-01-29 17:40:57,425 - INFO - Starting CSV pipeline run
+2026-01-29 17:40:57,445 - INFO - Connected to database successfully
+2026-01-29 17:40:57,445 - INFO - Processing CSV source: sample_users
+2026-01-29 17:40:57,445 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:40:57,446 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:40:57,448 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:40:57,448 - INFO - Processing CSV source: sample_products
+2026-01-29 17:40:57,448 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:40:57,449 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:40:57,450 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:40:57,450 - INFO - CSV pipeline run completed
+2026-01-29 17:41:27,457 - INFO - Starting CSV pipeline run
+2026-01-29 17:41:27,476 - INFO - Connected to database successfully
+2026-01-29 17:41:27,476 - INFO - Processing CSV source: sample_users
+2026-01-29 17:41:27,477 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:41:27,477 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:41:27,480 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:41:27,480 - INFO - Processing CSV source: sample_products
+2026-01-29 17:41:27,481 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:41:27,481 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:41:27,482 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:41:27,483 - INFO - CSV pipeline run completed
+2026-01-29 17:41:57,489 - INFO - Starting CSV pipeline run
+2026-01-29 17:41:57,507 - INFO - Connected to database successfully
+2026-01-29 17:41:57,508 - INFO - Processing CSV source: sample_users
+2026-01-29 17:41:57,508 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:41:57,509 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:41:57,511 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:41:57,511 - INFO - Processing CSV source: sample_products
+2026-01-29 17:41:57,512 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:41:57,512 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:41:57,513 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:41:57,514 - INFO - CSV pipeline run completed
+2026-01-29 17:42:27,520 - INFO - Starting CSV pipeline run
+2026-01-29 17:42:27,546 - INFO - Connected to database successfully
+2026-01-29 17:42:27,546 - INFO - Processing CSV source: sample_users
+2026-01-29 17:42:27,547 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:42:27,547 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:42:27,550 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:42:27,551 - INFO - Processing CSV source: sample_products
+2026-01-29 17:42:27,551 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:42:27,552 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:42:27,553 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:42:27,553 - INFO - CSV pipeline run completed
+2026-01-29 17:42:57,561 - INFO - Starting CSV pipeline run
+2026-01-29 17:42:57,587 - INFO - Connected to database successfully
+2026-01-29 17:42:57,587 - INFO - Processing CSV source: sample_users
+2026-01-29 17:42:57,587 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:42:57,588 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:42:57,590 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:42:57,590 - INFO - Processing CSV source: sample_products
+2026-01-29 17:42:57,591 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:42:57,591 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:42:57,592 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:42:57,593 - INFO - CSV pipeline run completed
+2026-01-29 17:43:27,600 - INFO - Starting CSV pipeline run
+2026-01-29 17:43:27,622 - INFO - Connected to database successfully
+2026-01-29 17:43:27,623 - INFO - Processing CSV source: sample_users
+2026-01-29 17:43:27,623 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:43:27,624 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:43:27,626 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:43:27,627 - INFO - Processing CSV source: sample_products
+2026-01-29 17:43:27,628 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:43:27,629 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:43:27,631 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:43:27,632 - INFO - CSV pipeline run completed
+2026-01-29 17:43:57,639 - INFO - Starting CSV pipeline run
+2026-01-29 17:43:57,661 - INFO - Connected to database successfully
+2026-01-29 17:43:57,662 - INFO - Processing CSV source: sample_users
+2026-01-29 17:43:57,662 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:43:57,662 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:43:57,665 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:43:57,666 - INFO - Processing CSV source: sample_products
+2026-01-29 17:43:57,666 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:43:57,667 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:43:57,668 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:43:57,668 - INFO - CSV pipeline run completed
+2026-01-29 17:44:27,677 - INFO - Starting CSV pipeline run
+2026-01-29 17:44:27,696 - INFO - Connected to database successfully
+2026-01-29 17:44:27,696 - INFO - Processing CSV source: sample_users
+2026-01-29 17:44:27,696 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:44:27,697 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:44:27,699 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:44:27,700 - INFO - Processing CSV source: sample_products
+2026-01-29 17:44:27,700 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:44:27,700 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:44:27,702 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:44:27,702 - INFO - CSV pipeline run completed
+2026-01-29 17:44:57,710 - INFO - Starting CSV pipeline run
+2026-01-29 17:44:57,735 - INFO - Connected to database successfully
+2026-01-29 17:44:57,736 - INFO - Processing CSV source: sample_users
+2026-01-29 17:44:57,736 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:44:57,737 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:44:57,740 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:44:57,740 - INFO - Processing CSV source: sample_products
+2026-01-29 17:44:57,741 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:44:57,741 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:44:57,743 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:44:57,743 - INFO - CSV pipeline run completed
+2026-01-29 17:45:27,751 - INFO - Starting CSV pipeline run
+2026-01-29 17:45:27,769 - INFO - Connected to database successfully
+2026-01-29 17:45:27,770 - INFO - Processing CSV source: sample_users
+2026-01-29 17:45:27,770 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:45:27,771 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:45:27,773 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:45:27,774 - INFO - Processing CSV source: sample_products
+2026-01-29 17:45:27,774 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:45:27,774 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:45:27,776 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:45:27,776 - INFO - CSV pipeline run completed
+2026-01-29 17:45:57,784 - INFO - Starting CSV pipeline run
+2026-01-29 17:45:57,802 - INFO - Connected to database successfully
+2026-01-29 17:45:57,803 - INFO - Processing CSV source: sample_users
+2026-01-29 17:45:57,803 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:45:57,804 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:45:57,806 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:45:57,807 - INFO - Processing CSV source: sample_products
+2026-01-29 17:45:57,807 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:45:57,808 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:45:57,809 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:45:57,809 - INFO - CSV pipeline run completed
+2026-01-29 17:46:27,816 - INFO - Starting CSV pipeline run
+2026-01-29 17:46:27,834 - INFO - Connected to database successfully
+2026-01-29 17:46:27,835 - INFO - Processing CSV source: sample_users
+2026-01-29 17:46:27,835 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:46:27,835 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:46:27,839 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:46:27,840 - INFO - Processing CSV source: sample_products
+2026-01-29 17:46:27,840 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:46:27,840 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:46:27,842 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:46:27,842 - INFO - CSV pipeline run completed
+2026-01-29 17:46:57,849 - INFO - Starting CSV pipeline run
+2026-01-29 17:46:57,868 - INFO - Connected to database successfully
+2026-01-29 17:46:57,868 - INFO - Processing CSV source: sample_users
+2026-01-29 17:46:57,868 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:46:57,869 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:46:57,871 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:46:57,872 - INFO - Processing CSV source: sample_products
+2026-01-29 17:46:57,872 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:46:57,873 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:46:57,874 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:46:57,874 - INFO - CSV pipeline run completed
+2026-01-29 17:47:27,882 - INFO - Starting CSV pipeline run
+2026-01-29 17:47:27,900 - INFO - Connected to database successfully
+2026-01-29 17:47:27,901 - INFO - Processing CSV source: sample_users
+2026-01-29 17:47:27,901 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:47:27,901 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:47:27,904 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:47:27,904 - INFO - Processing CSV source: sample_products
+2026-01-29 17:47:27,905 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:47:27,905 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:47:27,906 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:47:27,907 - INFO - CSV pipeline run completed
+2026-01-29 17:47:57,913 - INFO - Starting CSV pipeline run
+2026-01-29 17:47:57,933 - INFO - Connected to database successfully
+2026-01-29 17:47:57,933 - INFO - Processing CSV source: sample_users
+2026-01-29 17:47:57,934 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:47:57,934 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:47:57,936 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:47:57,937 - INFO - Processing CSV source: sample_products
+2026-01-29 17:47:57,937 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:47:57,938 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:47:57,939 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:47:57,940 - INFO - CSV pipeline run completed
+2026-01-29 17:48:27,946 - INFO - Starting CSV pipeline run
+2026-01-29 17:48:27,965 - INFO - Connected to database successfully
+2026-01-29 17:48:27,965 - INFO - Processing CSV source: sample_users
+2026-01-29 17:48:27,965 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:48:27,966 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:48:27,968 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:48:27,969 - INFO - Processing CSV source: sample_products
+2026-01-29 17:48:27,969 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:48:27,969 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:48:27,971 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:48:27,971 - INFO - CSV pipeline run completed
+2026-01-29 17:48:57,978 - INFO - Starting CSV pipeline run
+2026-01-29 17:48:57,997 - INFO - Connected to database successfully
+2026-01-29 17:48:57,998 - INFO - Processing CSV source: sample_users
+2026-01-29 17:48:57,998 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:48:57,998 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:48:58,001 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:48:58,001 - INFO - Processing CSV source: sample_products
+2026-01-29 17:48:58,002 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:48:58,002 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:48:58,004 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:48:58,004 - INFO - CSV pipeline run completed
+2026-01-29 17:49:28,011 - INFO - Starting CSV pipeline run
+2026-01-29 17:49:28,030 - INFO - Connected to database successfully
+2026-01-29 17:49:28,030 - INFO - Processing CSV source: sample_users
+2026-01-29 17:49:28,030 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:49:28,031 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:49:28,033 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:49:28,034 - INFO - Processing CSV source: sample_products
+2026-01-29 17:49:28,034 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:49:28,034 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:49:28,036 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:49:28,036 - INFO - CSV pipeline run completed
+2026-01-29 17:49:58,043 - INFO - Starting CSV pipeline run
+2026-01-29 17:49:58,062 - INFO - Connected to database successfully
+2026-01-29 17:49:58,062 - INFO - Processing CSV source: sample_users
+2026-01-29 17:49:58,063 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:49:58,065 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:49:58,068 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:49:58,068 - INFO - Processing CSV source: sample_products
+2026-01-29 17:49:58,069 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:49:58,069 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:49:58,070 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:49:58,070 - INFO - CSV pipeline run completed
+2026-01-29 17:50:28,082 - INFO - Starting CSV pipeline run
+2026-01-29 17:50:28,101 - INFO - Connected to database successfully
+2026-01-29 17:50:28,101 - INFO - Processing CSV source: sample_users
+2026-01-29 17:50:28,102 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:50:28,102 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:50:28,104 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:50:28,105 - INFO - Processing CSV source: sample_products
+2026-01-29 17:50:28,105 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:50:28,105 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:50:28,107 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:50:28,108 - INFO - CSV pipeline run completed
+2026-01-29 17:50:58,114 - INFO - Starting CSV pipeline run
+2026-01-29 17:50:58,134 - INFO - Connected to database successfully
+2026-01-29 17:50:58,134 - INFO - Processing CSV source: sample_users
+2026-01-29 17:50:58,134 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:50:58,135 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:50:58,137 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:50:58,138 - INFO - Processing CSV source: sample_products
+2026-01-29 17:50:58,138 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:50:58,139 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:50:58,140 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:50:58,140 - INFO - CSV pipeline run completed
+2026-01-29 17:51:28,147 - INFO - Starting CSV pipeline run
+2026-01-29 17:51:28,165 - INFO - Connected to database successfully
+2026-01-29 17:51:28,165 - INFO - Processing CSV source: sample_users
+2026-01-29 17:51:28,166 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:51:28,166 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:51:28,169 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:51:28,169 - INFO - Processing CSV source: sample_products
+2026-01-29 17:51:28,170 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:51:28,170 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:51:28,171 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:51:28,171 - INFO - CSV pipeline run completed
+2026-01-29 17:51:58,181 - INFO - Starting CSV pipeline run
+2026-01-29 17:51:58,200 - INFO - Connected to database successfully
+2026-01-29 17:51:58,200 - INFO - Processing CSV source: sample_users
+2026-01-29 17:51:58,201 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:51:58,201 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:51:58,204 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:51:58,204 - INFO - Processing CSV source: sample_products
+2026-01-29 17:51:58,205 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:51:58,205 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:51:58,206 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:51:58,206 - INFO - CSV pipeline run completed
+2026-01-29 17:52:28,214 - INFO - Starting CSV pipeline run
+2026-01-29 17:52:28,234 - INFO - Connected to database successfully
+2026-01-29 17:52:28,235 - INFO - Processing CSV source: sample_users
+2026-01-29 17:52:28,236 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:52:28,236 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:52:28,238 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:52:28,240 - INFO - Processing CSV source: sample_products
+2026-01-29 17:52:28,240 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:52:28,240 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:52:28,241 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:52:28,242 - INFO - CSV pipeline run completed
+2026-01-29 17:52:58,250 - INFO - Starting CSV pipeline run
+2026-01-29 17:52:58,273 - INFO - Connected to database successfully
+2026-01-29 17:52:58,273 - INFO - Processing CSV source: sample_users
+2026-01-29 17:52:58,274 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:52:58,274 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:52:58,277 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:52:58,278 - INFO - Processing CSV source: sample_products
+2026-01-29 17:52:58,279 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:52:58,280 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:52:58,282 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:52:58,283 - INFO - CSV pipeline run completed
+2026-01-29 17:53:28,338 - INFO - Starting CSV pipeline run
+2026-01-29 17:53:28,365 - INFO - Connected to database successfully
+2026-01-29 17:53:28,366 - INFO - Processing CSV source: sample_users
+2026-01-29 17:53:28,366 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:53:28,367 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:53:28,370 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:53:28,371 - INFO - Processing CSV source: sample_products
+2026-01-29 17:53:28,371 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:53:28,371 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:53:28,373 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:53:28,374 - INFO - CSV pipeline run completed
+2026-01-29 17:53:58,384 - INFO - Starting CSV pipeline run
+2026-01-29 17:53:58,403 - INFO - Connected to database successfully
+2026-01-29 17:53:58,404 - INFO - Processing CSV source: sample_users
+2026-01-29 17:53:58,404 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:53:58,404 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:53:58,407 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:53:58,408 - INFO - Processing CSV source: sample_products
+2026-01-29 17:53:58,408 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:53:58,409 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:53:58,410 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:53:58,411 - INFO - CSV pipeline run completed
+2026-01-29 17:54:28,418 - INFO - Starting CSV pipeline run
+2026-01-29 17:54:28,446 - INFO - Connected to database successfully
+2026-01-29 17:54:28,446 - INFO - Processing CSV source: sample_users
+2026-01-29 17:54:28,447 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:54:28,447 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:54:28,449 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:54:28,450 - INFO - Processing CSV source: sample_products
+2026-01-29 17:54:28,450 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:54:28,451 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:54:28,453 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:54:28,453 - INFO - CSV pipeline run completed
+2026-01-29 17:54:58,464 - INFO - Starting CSV pipeline run
+2026-01-29 17:54:58,485 - INFO - Connected to database successfully
+2026-01-29 17:54:58,485 - INFO - Processing CSV source: sample_users
+2026-01-29 17:54:58,486 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:54:58,486 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:54:58,488 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:54:58,489 - INFO - Processing CSV source: sample_products
+2026-01-29 17:54:58,489 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:54:58,490 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:54:58,491 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:54:58,491 - INFO - CSV pipeline run completed
+2026-01-29 17:55:28,498 - INFO - Starting CSV pipeline run
+2026-01-29 17:55:28,517 - INFO - Connected to database successfully
+2026-01-29 17:55:28,517 - INFO - Processing CSV source: sample_users
+2026-01-29 17:55:28,518 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:55:28,518 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:55:28,521 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:55:28,522 - INFO - Processing CSV source: sample_products
+2026-01-29 17:55:28,522 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:55:28,522 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:55:28,524 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:55:28,524 - INFO - CSV pipeline run completed
+2026-01-29 17:55:58,533 - INFO - Starting CSV pipeline run
+2026-01-29 17:55:58,552 - INFO - Connected to database successfully
+2026-01-29 17:55:58,553 - INFO - Processing CSV source: sample_users
+2026-01-29 17:55:58,553 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:55:58,554 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:55:58,556 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:55:58,557 - INFO - Processing CSV source: sample_products
+2026-01-29 17:55:58,557 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:55:58,558 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:55:58,560 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:55:58,560 - INFO - CSV pipeline run completed
+2026-01-29 17:56:28,567 - INFO - Starting CSV pipeline run
+2026-01-29 17:56:28,590 - INFO - Connected to database successfully
+2026-01-29 17:56:28,590 - INFO - Processing CSV source: sample_users
+2026-01-29 17:56:28,592 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:56:28,593 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:56:28,596 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:56:28,597 - INFO - Processing CSV source: sample_products
+2026-01-29 17:56:28,598 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:56:28,599 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:56:28,601 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:56:28,601 - INFO - CSV pipeline run completed
+2026-01-29 17:56:58,608 - INFO - Starting CSV pipeline run
+2026-01-29 17:56:58,627 - INFO - Connected to database successfully
+2026-01-29 17:56:58,628 - INFO - Processing CSV source: sample_users
+2026-01-29 17:56:58,628 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:56:58,628 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:56:58,631 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:56:58,631 - INFO - Processing CSV source: sample_products
+2026-01-29 17:56:58,632 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:56:58,633 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:56:58,634 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:56:58,635 - INFO - CSV pipeline run completed
+2026-01-29 17:57:28,641 - INFO - Starting CSV pipeline run
+2026-01-29 17:57:28,660 - INFO - Connected to database successfully
+2026-01-29 17:57:28,661 - INFO - Processing CSV source: sample_users
+2026-01-29 17:57:28,661 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:57:28,662 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:57:28,664 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:57:28,664 - INFO - Processing CSV source: sample_products
+2026-01-29 17:57:28,665 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:57:28,665 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:57:28,666 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:57:28,667 - INFO - CSV pipeline run completed
+2026-01-29 17:57:58,673 - INFO - Starting CSV pipeline run
+2026-01-29 17:57:58,693 - INFO - Connected to database successfully
+2026-01-29 17:57:58,693 - INFO - Processing CSV source: sample_users
+2026-01-29 17:57:58,694 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:57:58,694 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:57:58,697 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:57:58,697 - INFO - Processing CSV source: sample_products
+2026-01-29 17:57:58,697 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:57:58,698 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:57:58,699 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:57:58,700 - INFO - CSV pipeline run completed
+2026-01-29 17:58:28,707 - INFO - Starting CSV pipeline run
+2026-01-29 17:58:28,726 - INFO - Connected to database successfully
+2026-01-29 17:58:28,727 - INFO - Processing CSV source: sample_users
+2026-01-29 17:58:28,727 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:58:28,727 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:58:28,730 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:58:28,731 - INFO - Processing CSV source: sample_products
+2026-01-29 17:58:28,731 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:58:28,732 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:58:28,733 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:58:28,734 - INFO - CSV pipeline run completed
+2026-01-29 17:58:58,741 - INFO - Starting CSV pipeline run
+2026-01-29 17:58:58,762 - INFO - Connected to database successfully
+2026-01-29 17:58:58,762 - INFO - Processing CSV source: sample_users
+2026-01-29 17:58:58,763 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:58:58,763 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:58:58,766 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:58:58,767 - INFO - Processing CSV source: sample_products
+2026-01-29 17:58:58,768 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:58:58,768 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:58:58,769 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:58:58,770 - INFO - CSV pipeline run completed
+2026-01-29 17:59:28,779 - INFO - Starting CSV pipeline run
+2026-01-29 17:59:28,802 - INFO - Connected to database successfully
+2026-01-29 17:59:28,802 - INFO - Processing CSV source: sample_users
+2026-01-29 17:59:28,803 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:59:28,803 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:59:28,806 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:59:28,806 - INFO - Processing CSV source: sample_products
+2026-01-29 17:59:28,807 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:59:28,807 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:59:28,809 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:59:28,810 - INFO - CSV pipeline run completed
+2026-01-29 17:59:58,818 - INFO - Starting CSV pipeline run
+2026-01-29 17:59:58,845 - INFO - Connected to database successfully
+2026-01-29 17:59:58,846 - INFO - Processing CSV source: sample_users
+2026-01-29 17:59:58,846 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 17:59:58,847 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 17:59:58,851 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 17:59:58,851 - INFO - Processing CSV source: sample_products
+2026-01-29 17:59:58,852 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 17:59:58,852 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 17:59:58,853 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 17:59:58,854 - INFO - CSV pipeline run completed
+2026-01-29 18:00:28,861 - INFO - Starting CSV pipeline run
+2026-01-29 18:00:28,886 - INFO - Connected to database successfully
+2026-01-29 18:00:28,887 - INFO - Processing CSV source: sample_users
+2026-01-29 18:00:28,888 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:00:28,890 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:00:28,893 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:00:28,894 - INFO - Processing CSV source: sample_products
+2026-01-29 18:00:28,894 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:00:28,895 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:00:28,897 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:00:28,898 - INFO - CSV pipeline run completed
+2026-01-29 18:00:58,909 - INFO - Starting CSV pipeline run
+2026-01-29 18:00:58,962 - INFO - Connected to database successfully
+2026-01-29 18:00:58,963 - INFO - Processing CSV source: sample_users
+2026-01-29 18:00:58,967 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:00:58,970 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:00:58,975 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:00:58,979 - INFO - Processing CSV source: sample_products
+2026-01-29 18:00:58,981 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:00:58,983 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:00:58,988 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:00:58,989 - INFO - CSV pipeline run completed
+2026-01-29 18:01:29,015 - INFO - Starting CSV pipeline run
+2026-01-29 18:01:29,079 - INFO - Connected to database successfully
+2026-01-29 18:01:29,080 - INFO - Processing CSV source: sample_users
+2026-01-29 18:01:29,081 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:01:29,083 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:01:29,089 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:01:29,090 - INFO - Processing CSV source: sample_products
+2026-01-29 18:01:29,091 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:01:29,092 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:01:29,096 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:01:29,097 - INFO - CSV pipeline run completed
+2026-01-29 18:01:59,112 - INFO - Starting CSV pipeline run
+2026-01-29 18:01:59,173 - INFO - Connected to database successfully
+2026-01-29 18:01:59,176 - INFO - Processing CSV source: sample_users
+2026-01-29 18:01:59,178 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:01:59,180 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:01:59,185 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:01:59,187 - INFO - Processing CSV source: sample_products
+2026-01-29 18:01:59,188 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:01:59,189 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:01:59,192 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:01:59,193 - INFO - CSV pipeline run completed
+2026-01-29 18:02:29,207 - INFO - Starting CSV pipeline run
+2026-01-29 18:02:29,248 - INFO - Connected to database successfully
+2026-01-29 18:02:29,249 - INFO - Processing CSV source: sample_users
+2026-01-29 18:02:29,250 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:02:29,253 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:02:29,259 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:02:29,259 - INFO - Processing CSV source: sample_products
+2026-01-29 18:02:29,260 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:02:29,261 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:02:29,264 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:02:29,265 - INFO - CSV pipeline run completed
+2026-01-29 18:02:59,274 - INFO - Starting CSV pipeline run
+2026-01-29 18:02:59,314 - INFO - Connected to database successfully
+2026-01-29 18:02:59,315 - INFO - Processing CSV source: sample_users
+2026-01-29 18:02:59,316 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:02:59,316 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:02:59,319 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:02:59,320 - INFO - Processing CSV source: sample_products
+2026-01-29 18:02:59,320 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:02:59,321 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:02:59,323 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:02:59,324 - INFO - CSV pipeline run completed
+2026-01-29 18:03:29,333 - INFO - Starting CSV pipeline run
+2026-01-29 18:03:29,352 - INFO - Connected to database successfully
+2026-01-29 18:03:29,352 - INFO - Processing CSV source: sample_users
+2026-01-29 18:03:29,352 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:03:29,353 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:03:29,355 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:03:29,356 - INFO - Processing CSV source: sample_products
+2026-01-29 18:03:29,356 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:03:29,356 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:03:29,358 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:03:29,358 - INFO - CSV pipeline run completed
+2026-01-29 18:03:59,365 - INFO - Starting CSV pipeline run
+2026-01-29 18:03:59,389 - INFO - Connected to database successfully
+2026-01-29 18:03:59,389 - INFO - Processing CSV source: sample_users
+2026-01-29 18:03:59,389 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:03:59,390 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:03:59,393 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:03:59,393 - INFO - Processing CSV source: sample_products
+2026-01-29 18:03:59,394 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:03:59,395 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:03:59,397 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:03:59,398 - INFO - CSV pipeline run completed
+2026-01-29 18:04:29,407 - INFO - Starting CSV pipeline run
+2026-01-29 18:04:29,474 - INFO - Connected to database successfully
+2026-01-29 18:04:29,476 - INFO - Processing CSV source: sample_users
+2026-01-29 18:04:29,477 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:04:29,477 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:04:29,483 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:04:29,484 - INFO - Processing CSV source: sample_products
+2026-01-29 18:04:29,484 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:04:29,485 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:04:29,489 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:04:29,490 - INFO - CSV pipeline run completed
+2026-01-29 18:04:59,507 - INFO - Starting CSV pipeline run
+2026-01-29 18:04:59,569 - INFO - Connected to database successfully
+2026-01-29 18:04:59,572 - INFO - Processing CSV source: sample_users
+2026-01-29 18:04:59,576 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:04:59,579 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:04:59,585 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:04:59,588 - INFO - Processing CSV source: sample_products
+2026-01-29 18:04:59,589 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:04:59,590 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:04:59,595 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:04:59,598 - INFO - CSV pipeline run completed
+2026-01-29 18:05:29,613 - INFO - Starting CSV pipeline run
+2026-01-29 18:05:29,652 - INFO - Connected to database successfully
+2026-01-29 18:05:29,652 - INFO - Processing CSV source: sample_users
+2026-01-29 18:05:29,653 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:05:29,654 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:05:29,658 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:05:29,659 - INFO - Processing CSV source: sample_products
+2026-01-29 18:05:29,660 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:05:29,661 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:05:29,664 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:05:29,665 - INFO - CSV pipeline run completed
+2026-01-29 18:05:59,674 - INFO - Starting CSV pipeline run
+2026-01-29 18:05:59,696 - INFO - Connected to database successfully
+2026-01-29 18:05:59,697 - INFO - Processing CSV source: sample_users
+2026-01-29 18:05:59,698 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:05:59,699 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:05:59,701 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:05:59,703 - INFO - Processing CSV source: sample_products
+2026-01-29 18:05:59,704 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:05:59,704 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:05:59,705 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:05:59,706 - INFO - CSV pipeline run completed
+2026-01-29 18:06:29,712 - INFO - Starting CSV pipeline run
+2026-01-29 18:06:29,732 - INFO - Connected to database successfully
+2026-01-29 18:06:29,733 - INFO - Processing CSV source: sample_users
+2026-01-29 18:06:29,733 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:06:29,733 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:06:29,737 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:06:29,737 - INFO - Processing CSV source: sample_products
+2026-01-29 18:06:29,737 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:06:29,738 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:06:29,739 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:06:29,739 - INFO - CSV pipeline run completed
+2026-01-29 18:06:59,745 - INFO - Starting CSV pipeline run
+2026-01-29 18:06:59,765 - INFO - Connected to database successfully
+2026-01-29 18:06:59,765 - INFO - Processing CSV source: sample_users
+2026-01-29 18:06:59,765 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:06:59,766 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:06:59,769 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:06:59,770 - INFO - Processing CSV source: sample_products
+2026-01-29 18:06:59,770 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:06:59,770 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:06:59,772 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:06:59,773 - INFO - CSV pipeline run completed
+2026-01-29 18:07:29,782 - INFO - Starting CSV pipeline run
+2026-01-29 18:07:29,801 - INFO - Connected to database successfully
+2026-01-29 18:07:29,801 - INFO - Processing CSV source: sample_users
+2026-01-29 18:07:29,802 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:07:29,803 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:07:29,805 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:07:29,805 - INFO - Processing CSV source: sample_products
+2026-01-29 18:07:29,806 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:07:29,806 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:07:29,808 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:07:29,808 - INFO - CSV pipeline run completed
+2026-01-29 18:07:59,815 - INFO - Starting CSV pipeline run
+2026-01-29 18:07:59,835 - INFO - Connected to database successfully
+2026-01-29 18:07:59,835 - INFO - Processing CSV source: sample_users
+2026-01-29 18:07:59,836 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:07:59,836 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:07:59,839 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:07:59,840 - INFO - Processing CSV source: sample_products
+2026-01-29 18:07:59,840 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:07:59,841 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:07:59,842 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:07:59,843 - INFO - CSV pipeline run completed
+2026-01-29 18:08:29,850 - INFO - Starting CSV pipeline run
+2026-01-29 18:08:29,877 - INFO - Connected to database successfully
+2026-01-29 18:08:29,878 - INFO - Processing CSV source: sample_users
+2026-01-29 18:08:29,878 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:08:29,879 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:08:29,881 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:08:29,882 - INFO - Processing CSV source: sample_products
+2026-01-29 18:08:29,882 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:08:29,883 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:08:29,884 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:08:29,885 - INFO - CSV pipeline run completed
+2026-01-29 18:08:59,895 - INFO - Starting CSV pipeline run
+2026-01-29 18:08:59,913 - INFO - Connected to database successfully
+2026-01-29 18:08:59,914 - INFO - Processing CSV source: sample_users
+2026-01-29 18:08:59,914 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:08:59,915 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:08:59,917 - ERROR - Failed to create CSV import record: relation "csv_imports" does not exist
+LINE 2:                 INSERT INTO csv_imports (id, source_name, fi...
+                                    ^
+
+2026-01-29 18:08:59,918 - INFO - Processing CSV source: sample_products
+2026-01-29 18:08:59,918 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:08:59,918 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:08:59,920 - ERROR - Failed to create CSV import record: current transaction is aborted, commands ignored until end of transaction block
+
+2026-01-29 18:08:59,920 - INFO - CSV pipeline run completed
+2026-01-29 18:09:30,327 - INFO - Configuration loaded successfully
+2026-01-29 18:09:30,327 - INFO - Starting CSV pipeline run
+2026-01-29 18:09:30,350 - INFO - Connected to database successfully
+2026-01-29 18:09:30,351 - INFO - Processing CSV source: sample_users
+2026-01-29 18:09:30,351 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:09:30,352 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:09:30,372 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:09:30,399 - INFO - Loaded 10 rows to users table
+2026-01-29 18:09:30,403 - INFO - Successfully processed sample_users: 10 rows loaded in 0.05s
+2026-01-29 18:09:30,404 - INFO - Processing CSV source: sample_products
+2026-01-29 18:09:30,404 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:09:30,404 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:09:30,417 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:09:30,441 - INFO - Loaded 10 rows to products table
+2026-01-29 18:09:30,445 - INFO - Successfully processed sample_products: 10 rows loaded in 0.04s
+2026-01-29 18:09:30,445 - INFO - CSV pipeline run completed
+2026-01-29 18:09:30,446 - INFO - CSV pipeline scheduled to run every 30 seconds
+2026-01-29 18:10:00,454 - INFO - Starting CSV pipeline run
+2026-01-29 18:10:00,478 - INFO - Connected to database successfully
+2026-01-29 18:10:00,479 - INFO - Processing CSV source: sample_users
+2026-01-29 18:10:00,480 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:10:00,484 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:10:00,516 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:10:00,551 - INFO - Loaded 10 rows to users table
+2026-01-29 18:10:00,557 - INFO - Successfully processed sample_users: 10 rows loaded in 0.07s
+2026-01-29 18:10:00,557 - INFO - Processing CSV source: sample_products
+2026-01-29 18:10:00,558 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:10:00,558 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:10:00,575 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:10:00,605 - INFO - Loaded 10 rows to products table
+2026-01-29 18:10:00,612 - INFO - Successfully processed sample_products: 10 rows loaded in 0.05s
+2026-01-29 18:10:00,613 - INFO - CSV pipeline run completed
+2026-01-29 18:10:30,621 - INFO - Starting CSV pipeline run
+2026-01-29 18:10:30,644 - INFO - Connected to database successfully
+2026-01-29 18:10:30,644 - INFO - Processing CSV source: sample_users
+2026-01-29 18:10:30,645 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:10:30,645 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:10:30,664 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:10:30,694 - INFO - Loaded 10 rows to users table
+2026-01-29 18:10:30,699 - INFO - Successfully processed sample_users: 10 rows loaded in 0.05s
+2026-01-29 18:10:30,700 - INFO - Processing CSV source: sample_products
+2026-01-29 18:10:30,700 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:10:30,701 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:10:30,713 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:10:30,739 - INFO - Loaded 10 rows to products table
+2026-01-29 18:10:30,744 - INFO - Successfully processed sample_products: 10 rows loaded in 0.04s
+2026-01-29 18:10:30,744 - INFO - CSV pipeline run completed
+2026-01-29 18:11:00,751 - INFO - Starting CSV pipeline run
+2026-01-29 18:11:00,774 - INFO - Connected to database successfully
+2026-01-29 18:11:00,775 - INFO - Processing CSV source: sample_users
+2026-01-29 18:11:00,775 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:11:00,775 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:11:00,811 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:11:00,833 - INFO - Loaded 10 rows to users table
+2026-01-29 18:11:00,839 - INFO - Successfully processed sample_users: 10 rows loaded in 0.06s
+2026-01-29 18:11:00,839 - INFO - Processing CSV source: sample_products
+2026-01-29 18:11:00,840 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:11:00,840 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:11:00,852 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:11:00,877 - INFO - Loaded 10 rows to products table
+2026-01-29 18:11:00,881 - INFO - Successfully processed sample_products: 10 rows loaded in 0.04s
+2026-01-29 18:11:00,881 - INFO - CSV pipeline run completed
+2026-01-29 18:11:30,891 - INFO - Starting CSV pipeline run
+2026-01-29 18:11:30,950 - INFO - Connected to database successfully
+2026-01-29 18:11:30,951 - INFO - Processing CSV source: sample_users
+2026-01-29 18:11:30,952 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:11:30,954 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:11:31,003 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:11:31,061 - INFO - Loaded 10 rows to users table
+2026-01-29 18:11:31,071 - INFO - Successfully processed sample_users: 10 rows loaded in 0.11s
+2026-01-29 18:11:31,073 - INFO - Processing CSV source: sample_products
+2026-01-29 18:11:31,074 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:11:31,075 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:11:31,099 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:11:31,169 - INFO - Loaded 10 rows to products table
+2026-01-29 18:11:31,177 - INFO - Successfully processed sample_products: 10 rows loaded in 0.10s
+2026-01-29 18:11:31,179 - INFO - CSV pipeline run completed
+2026-01-29 18:12:01,194 - INFO - Starting CSV pipeline run
+2026-01-29 18:12:01,236 - INFO - Connected to database successfully
+2026-01-29 18:12:01,238 - INFO - Processing CSV source: sample_users
+2026-01-29 18:12:01,239 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:12:01,239 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:12:01,286 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:12:01,339 - INFO - Loaded 10 rows to users table
+2026-01-29 18:12:01,348 - INFO - Successfully processed sample_users: 10 rows loaded in 0.10s
+2026-01-29 18:12:01,349 - INFO - Processing CSV source: sample_products
+2026-01-29 18:12:01,350 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:12:01,351 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:12:01,374 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:12:01,433 - INFO - Loaded 10 rows to products table
+2026-01-29 18:12:01,441 - INFO - Successfully processed sample_products: 10 rows loaded in 0.08s
+2026-01-29 18:12:01,442 - INFO - CSV pipeline run completed
+2026-01-29 18:12:31,454 - INFO - Starting CSV pipeline run
+2026-01-29 18:12:31,498 - INFO - Connected to database successfully
+2026-01-29 18:12:31,499 - INFO - Processing CSV source: sample_users
+2026-01-29 18:12:31,500 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:12:31,500 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:12:31,536 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:12:31,579 - INFO - Loaded 10 rows to users table
+2026-01-29 18:12:31,586 - INFO - Successfully processed sample_users: 10 rows loaded in 0.08s
+2026-01-29 18:12:31,588 - INFO - Processing CSV source: sample_products
+2026-01-29 18:12:31,589 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:12:31,590 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:12:31,612 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:12:31,682 - INFO - Loaded 10 rows to products table
+2026-01-29 18:12:31,691 - INFO - Successfully processed sample_products: 10 rows loaded in 0.09s
+2026-01-29 18:12:31,692 - INFO - CSV pipeline run completed
+2026-01-29 18:13:01,712 - INFO - Starting CSV pipeline run
+2026-01-29 18:13:01,759 - INFO - Connected to database successfully
+2026-01-29 18:13:01,760 - INFO - Processing CSV source: sample_users
+2026-01-29 18:13:01,760 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:13:01,761 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:13:01,790 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:13:01,824 - INFO - Loaded 10 rows to users table
+2026-01-29 18:13:01,833 - INFO - Successfully processed sample_users: 10 rows loaded in 0.06s
+2026-01-29 18:13:01,834 - INFO - Processing CSV source: sample_products
+2026-01-29 18:13:01,834 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:13:01,835 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:13:01,853 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:13:01,897 - INFO - Loaded 10 rows to products table
+2026-01-29 18:13:01,902 - INFO - Successfully processed sample_products: 10 rows loaded in 0.06s
+2026-01-29 18:13:01,903 - INFO - CSV pipeline run completed
+2026-01-29 18:13:31,913 - INFO - Starting CSV pipeline run
+2026-01-29 18:13:32,012 - INFO - Connected to database successfully
+2026-01-29 18:13:32,013 - INFO - Processing CSV source: sample_users
+2026-01-29 18:13:32,015 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:13:32,017 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:13:32,068 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:13:32,133 - INFO - Loaded 10 rows to users table
+2026-01-29 18:13:32,143 - INFO - Successfully processed sample_users: 10 rows loaded in 0.12s
+2026-01-29 18:13:32,145 - INFO - Processing CSV source: sample_products
+2026-01-29 18:13:32,149 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:13:32,153 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:13:32,191 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:13:32,275 - INFO - Loaded 10 rows to products table
+2026-01-29 18:13:32,287 - INFO - Successfully processed sample_products: 10 rows loaded in 0.13s
+2026-01-29 18:13:32,290 - INFO - CSV pipeline run completed
+2026-01-29 18:14:02,303 - INFO - Starting CSV pipeline run
+2026-01-29 18:14:02,359 - INFO - Connected to database successfully
+2026-01-29 18:14:02,360 - INFO - Processing CSV source: sample_users
+2026-01-29 18:14:02,361 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:14:02,362 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:14:02,394 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:14:02,444 - INFO - Loaded 10 rows to users table
+2026-01-29 18:14:02,452 - INFO - Successfully processed sample_users: 10 rows loaded in 0.08s
+2026-01-29 18:14:02,453 - INFO - Processing CSV source: sample_products
+2026-01-29 18:14:02,453 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:14:02,454 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:14:02,479 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:14:02,541 - INFO - Loaded 10 rows to products table
+2026-01-29 18:14:02,550 - INFO - Successfully processed sample_products: 10 rows loaded in 0.09s
+2026-01-29 18:14:02,551 - INFO - CSV pipeline run completed
+2026-01-29 18:14:32,565 - INFO - Starting CSV pipeline run
+2026-01-29 18:14:32,646 - INFO - Connected to database successfully
+2026-01-29 18:14:32,647 - INFO - Processing CSV source: sample_users
+2026-01-29 18:14:32,648 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:14:32,649 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:14:32,695 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:14:32,752 - INFO - Loaded 10 rows to users table
+2026-01-29 18:14:32,761 - INFO - Successfully processed sample_users: 10 rows loaded in 0.11s
+2026-01-29 18:14:32,762 - INFO - Processing CSV source: sample_products
+2026-01-29 18:14:32,765 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:14:32,766 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:14:32,791 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:14:32,846 - INFO - Loaded 10 rows to products table
+2026-01-29 18:14:32,854 - INFO - Successfully processed sample_products: 10 rows loaded in 0.08s
+2026-01-29 18:14:32,855 - INFO - CSV pipeline run completed
+2026-01-29 18:15:02,875 - INFO - Starting CSV pipeline run
+2026-01-29 18:15:02,935 - INFO - Connected to database successfully
+2026-01-29 18:15:02,937 - INFO - Processing CSV source: sample_users
+2026-01-29 18:15:02,938 - INFO - Downloading CSV from file:///app/sample_data/users.csv
+2026-01-29 18:15:02,939 - INFO - Read 522 bytes from local file /app/sample_data/users.csv
+2026-01-29 18:15:02,988 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:15:03,057 - INFO - Loaded 10 rows to users table
+2026-01-29 18:15:03,068 - INFO - Successfully processed sample_users: 10 rows loaded in 0.12s
+2026-01-29 18:15:03,069 - INFO - Processing CSV source: sample_products
+2026-01-29 18:15:03,073 - INFO - Downloading CSV from file:///app/sample_data/products.csv
+2026-01-29 18:15:03,074 - INFO - Read 351 bytes from local file /app/sample_data/products.csv
+2026-01-29 18:15:03,114 - INFO - Parsed CSV with 10 rows and 4 columns
+2026-01-29 18:15:03,177 - INFO - Loaded 10 rows to products table
+2026-01-29 18:15:03,186 - INFO - Successfully processed sample_products: 10 rows loaded in 0.11s
+2026-01-29 18:15:03,187 - INFO - CSV pipeline run completed

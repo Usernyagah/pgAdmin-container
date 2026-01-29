@@ -1,0 +1,23 @@
+csv_sources:
+  - name: "sample_users"
+    url: "file:///app/sample_data/users.csv"
+    table: "users"
+    schedule: "*/1 * * * *"  # Every 1 minute for testing
+    delimiter: ","
+    has_header: true
+    
+  - name: "sample_products"
+    url: "file:///app/sample_data/products.csv"
+    table: "products"
+    schedule: "*/2 * * * *"  # Every 2 minutes for testing
+    delimiter: ","
+    has_header: true
+
+database:
+  batch_size: 1000
+  max_retries: 3
+  timeout: 30
+
+logging:
+  level: "INFO"
+  log_file: "/app/logs/csv_pipeline.log"
