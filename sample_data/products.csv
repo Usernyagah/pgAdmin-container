@@ -1,0 +1,11 @@
+product_name,category,price,stock_quantity
+Laptop,Electronics,999.99,50
+Mouse,Electronics,29.99,200
+Keyboard,Electronics,79.99,150
+Monitor,Electronics,349.99,80
+Desk Chair,Furniture,199.99,120
+Office Desk,Furniture,399.99,40
+Coffee Maker,Appliances,89.99,75
+Microwave,Appliances,149.99,60
+Headphones,Electronics,149.99,180
+Webcam,Electronics,69.99,90
